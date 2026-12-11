@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    M365 God-Tier Admin Tool v4.1 - Storage + Security + File Management + Tenant Admin + Teams
+    M365 God-Tier Admin Tool  - Storage + Security + File Management + Tenant Admin + Teams
 .DESCRIPTION
     Run in WINDOWS POWERSHELL 5.1 (SharePoint Online module does not run in PS7).
     v4.1: complete single file (v3.5 engine + v4.0 additions).
