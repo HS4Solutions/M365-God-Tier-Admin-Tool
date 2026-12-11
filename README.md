@@ -22,11 +22,11 @@ storage monitoring.
 
 ## 2. Starting the tool
 
-1. Rename the file to `.ps1` (for example `Empty_SPO_Sites_RecyleBinv3_8.ps1`).
+1. Rename the file to `.ps1` (for example `Microsoft 365 administrators.ps1`).
 2. Open **Windows PowerShell 5.1** (not PowerShell 7).
 3. Run:
    ```powershell
-   powershell.exe -ExecutionPolicy Bypass -File .\Empty_SPO_Sites_RecyleBinv3_8.ps1
+   powershell.exe -ExecutionPolicy Bypass -File .\Microsoft 365 administrators.ps1
    ```
 4. Fill in the top bar:
    - **SPO admin URL**: for example `https://<tenant>-admin.sharepoint.com`
